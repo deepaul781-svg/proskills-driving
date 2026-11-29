@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://deepaul781-svg.github.io/proskills-driving/sitemap.xml
